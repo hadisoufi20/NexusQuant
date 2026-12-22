@@ -66,8 +66,8 @@ Get a Groq API key at https://console.groq.com/keys.
 
 ## Related
 
-- **Architecture overview:** [hadisoufi20.github.io](https://hadisoufi20.github.io/)
-- **Research — four SSRN working papers:** [ssrn.com/author=13197688](https://ssrn.com/author=13197688)
+- **Architecture overview:** [hadisoufi.com/zvakthor](https://hadisoufi.com/zvakthor/)
+- **Research — seven SSRN working papers:** [ssrn.com/author=13197688](https://ssrn.com/author=13197688)
 - **ORCID:** [0009-0009-4656-5983](https://orcid.org/0009-0009-4656-5983)
 - **Author:** Hadi Soufi — AI systems architect, Founder of ZVAKTHOR
 
